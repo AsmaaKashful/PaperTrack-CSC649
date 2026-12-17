@@ -1,0 +1,15 @@
+{
+    "training_samples": 3200,
+    "training_data_sha256": "266e3eee56dde3cba8ddf2d405c913a7843634f64dea801f7faf1e1a60a46e4a",
+    "final_experiment_config_sha256": "edbb39117047cf66d5584260eeb1945e8160fcaace27fe6b555987368e16bd42",
+    "final_feature_manifest_sha256": "b1661feeaf7dad188b5a6635a4c15c931823ea05a223c16240d86a661241381c",
+    "training_results_sha256": "6f23c09d004cec9a2ca68c63c5c86af5481248406fe4e4c213adc3d04db07858",
+    "feature_preparation_seconds": 0.25658580000163056,
+    "model_files": {
+        "final_naive_bayes_model.pkl": "5620c3cb8ca9a631aae3566ce09aee496d1de6d569659eb11aeb51311814f416",
+        "final_logistic_regression_model.pkl": "963febe4d687f0faadb8c437a12b3cf79c27746a1306df3566617413d6fa7bef",
+        "final_tfidf_svm_model.pkl": "50b970874f5198abd6590565fd9643fea8789934e31aedcee3ac0912f0049502",
+        "final_specter2_svm_model.pkl": "5a88c66e23d9e6a9b6bd81f39524804b7f79ef04849aadf6439ac409e334348c",
+        "final_hybrid_svm_model.pkl": "cf0131717b44ce564b697e7aebaf07d449872479383eb25f36c257851251fe0d"
+    }
+}

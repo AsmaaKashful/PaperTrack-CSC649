@@ -1,0 +1,123 @@
+
+# ==========================================
+# PaperTrack CSC649 - Git Ignore
+# ==========================================
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyCharm and IDE settings
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Sensitive information
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Original dataset
+*.parquet
+
+# Large feature matrices
+*.npy
+*.npz
+
+# Pretrained model caches
+.cache/
+huggingface_cache/
+models_cache/
+
+# Sample research documents
+sample_papers/
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Distribution and build files
+build/
+dist/
+*.egg-info/
+
+# ==========================================
+# PaperTrack project-specific exclusions
+# ==========================================
+
+# Backup application files
+app_baseline_backup.py
+app_before_redesign.py
+app_hybrid_backup.py
+document_extraction_backup.py
+
+# Temporary debugging files
+debug_alignment.py
+unmatched_testing.csv
+unmatched_training.csv
+
+# Raw and intermediate dataset copies
+dataset_paper_groups.csv
+dataset_fresh_evaluation_pool.csv
+dataset_training_metadata.csv
+dataset_testing_metadata.csv
+dataset_multi_paper_groups.csv
+dataset_duplicate_text_groups.csv
+dataset_excluded_related_papers.csv
+dataset_metadata_audit.csv
+
+# Detailed dataset audit records
+dataset_candidate_id_issues.csv
+dataset_candidate_id_collisions.csv
+dataset_near_duplicate_pairs.csv
+dataset_cross_split_near_duplicates.csv
+dataset_near_duplicates_different_labels.csv
+dataset_preprint_version_groups.csv
+dataset_group_leakage.csv
+
+# Research paper text datasets
+research_papers_4000.csv
+preprocessed_data.csv
+training_data.csv
+testing_data.csv
+
+# Intermediate aligned datasets
+specter2_training_aligned.csv
+specter2_testing_aligned.csv
+specter2_pilot_samples.csv
+
+# Final testing dataset copies
+final_testing_aligned.csv
+final_testing_data.csv
+final_testing_metadata.csv
+
+# Detailed predictions containing paper text
+final_all_model_predictions.csv
+final_hybrid_misclassified_papers.csv
+final_manual_error_review.csv
+hybrid_svm_predictions.csv
+specter2_svm_predictions.csv
+
+# Document extraction containing paper text
+document_extraction_test_results.csv
+
+# Preliminary trained models
+naive_bayes_model.pkl
+logistic_regression_model.pkl
+svm_model.pkl
+tfidf_vectorizer.pkl
+specter2_svm_model.pkl
+hybrid_svm_model.pkl

@@ -1,0 +1,3 @@
+dataset,documents,features,processing_seconds,seconds_per_document
+Training,3200,768,1263.692764800042,0.3949039890000131
+Testing,800,768,313.3221388000529,0.39165267350006616

@@ -1,0 +1,13 @@
+{
+    "final_testing_data_sha256": "a0f3dfc92126f937ffd2f387c95e1e9ec75f16e107a92528b8a74fd82e821e50",
+    "final_experiment_config_sha256": "edbb39117047cf66d5584260eeb1945e8160fcaace27fe6b555987368e16bd42",
+    "final_model_manifest_sha256": "4ba3b4b70ffa3752664f9c086a23cc5e32905de3ca5665a973de36f05381c071",
+    "evaluation_files": {
+        "final_model_performance.csv": "93096ec6db10688143cb0dc78ea22ee31a3a942fc20e0193610b6beacd42ff4c",
+        "final_per_track_results.csv": "9bf11a2aa2f22fa0c3ceb205733980da4bd31bd132d6731bc6fac18ffee7765f",
+        "final_all_model_predictions.csv": "a5fe8f22bde011a08556defee9aba9bb8f51bd77d5b8ecf23bcd588debdcd29c",
+        "final_confusion_matrices.json": "f19c45a2c7f645e618335fdcb887ad7c867d8dca6a7f5257646c6bfa52231c31",
+        "final_feature_ablation_results.csv": "f3ce1a6921ad83bc7fee9535f3b11f0e87406971167482c038d3c5a66cc3eadd",
+        "final_efficiency_results.csv": "b8cc0dfedafaade53321f48fca86c2e8565ddcae16f4e26ac51bf4d051303671"
+    }
+}

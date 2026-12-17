@@ -1,0 +1,5 @@
+# Preserve original bytes for integrity verification
+*.json -text
+*.csv -text
+*.pkl binary
+*.png binary

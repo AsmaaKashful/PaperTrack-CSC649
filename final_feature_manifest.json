@@ -1,0 +1,16 @@
+{
+    "training_data_sha256": "266e3eee56dde3cba8ddf2d405c913a7843634f64dea801f7faf1e1a60a46e4a",
+    "final_testing_data_sha256": "a0f3dfc92126f937ffd2f387c95e1e9ec75f16e107a92528b8a74fd82e821e50",
+    "final_testing_aligned_sha256": "a53fc33a35b65df56c7bf84cc6118a300596c5a4d281f9308dc6eb78fa3bec95",
+    "final_experiment_config_sha256": "edbb39117047cf66d5584260eeb1945e8160fcaace27fe6b555987368e16bd42",
+    "model_loading_seconds": 3.6922338000003947,
+    "feature_files": {
+        "final_tfidf_vectorizer.pkl": "0ef3526b35ca2bcab9d07b084f8ab2ecee4c8337b44694d920f5ebf1a95e2ece",
+        "X_final_train_tfidf.npz": "a6b6a29e39ff8b2797a49f51b9ec970cab2984bb377400b777247fa6eacad27f",
+        "X_final_test_tfidf.npz": "c823b2998fda2046572846e50170ae127a87c8a291b28bf274a078cd21868af7",
+        "X_train_specter2.npy": "cff85b3243ee26135d794475e7b57255470aa29a5c6c36f930501787f0dd1769",
+        "X_final_test_specter2.npy": "e8793bd05cf70c2c77b690c1a444f23b916671a36dc0e2c345f799754a17cdeb",
+        "X_final_train_hybrid.npz": "3bd9d466a00896eae659f57a802420205a8d25fd4cd1b269db58280f9ef7b5ee",
+        "X_final_test_hybrid.npz": "7087c4d73eb13dbbe3c8d732f3e35bf5ec7dacc13df8fe51ecc88548a33c5bba"
+    }
+}

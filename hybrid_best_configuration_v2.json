@@ -1,0 +1,41 @@
+{
+    "best_overall": {
+        "configuration": "Lexical Dominant",
+        "tfidf_weight": 1.0,
+        "specter2_weight": 0.5,
+        "C": 1.0,
+        "mean_cv_accuracy": 0.9421875,
+        "mean_cv_macro_f1": 0.9422145002464299,
+        "std_cv_macro_f1": 0.005261405185476768
+    },
+    "best_hybrid": {
+        "configuration": "Lexical Dominant",
+        "tfidf_weight": 1.0,
+        "specter2_weight": 0.5,
+        "C": 1.0,
+        "mean_cv_accuracy": 0.9421875,
+        "mean_cv_macro_f1": 0.9422145002464299,
+        "std_cv_macro_f1": 0.005261405185476768
+    },
+    "best_lexical": {
+        "configuration": "Lexical Only",
+        "tfidf_weight": 1.0,
+        "specter2_weight": 0.0,
+        "C": 1.0,
+        "mean_cv_accuracy": 0.93625,
+        "mean_cv_macro_f1": 0.9362691729627356,
+        "std_cv_macro_f1": 0.004868961406360901
+    },
+    "best_semantic": {
+        "configuration": "Semantic Only",
+        "tfidf_weight": 0.0,
+        "specter2_weight": 1.0,
+        "C": 1.0,
+        "mean_cv_accuracy": 0.9375,
+        "mean_cv_macro_f1": 0.9375900365515403,
+        "std_cv_macro_f1": 0.011134614112932583
+    },
+    "normalization": "Separate L2 and final L2",
+    "selection_metric": "Mean CV Macro F1",
+    "cross_validation": "Existing group-aware 5-fold assignments"
+}

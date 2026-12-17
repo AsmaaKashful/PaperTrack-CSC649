@@ -1,0 +1,2 @@
+model,feature_dimension,tfidf_weight,specter2_weight,C,accuracy,macro_precision,macro_recall,macro_f1_score,training_time_seconds,prediction_time_seconds,correct_predictions,incorrect_predictions
+TF-IDF + SPECTER2 + SVM,5768,1.0,1.0,1.0,0.9525,0.9531878977286232,0.9524999999999999,0.9527534777034248,0.42220749997068197,0.009887099964544177,762,38

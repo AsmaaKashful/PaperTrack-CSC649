@@ -1,0 +1,2 @@
+feature_method,tfidf_dimensions,specter2_dimensions,hybrid_dimensions,training_samples,testing_samples,normalization,fusion_method,tfidf_weight,specter2_weight,fusion_time_seconds,training_density_percent,testing_density_percent
+TF-IDF + SPECTER2,5000,768,5768,3200,800,Separate L2 normalization,Feature concatenation,1.0,1.0,0.1953824000665918,14.745914961858531,14.7156943481276

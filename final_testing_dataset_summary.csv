@@ -1,0 +1,5 @@
+label,track_name,training_samples,fresh_testing_samples,random_state
+0,Algorithms,800,200,42
+1,NLP and Artificial Intelligence,800,200,42
+2,Systems and Infrastructure,800,200,42
+3,Computer Vision,800,200,42

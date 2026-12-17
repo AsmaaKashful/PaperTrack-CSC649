@@ -1,0 +1,11 @@
+actual_track,predicted_track,error_count,percentage_of_total_errors
+NLP and Artificial Intelligence,Computer Vision,12,30.0
+Computer Vision,NLP and Artificial Intelligence,9,22.5
+Systems and Infrastructure,Computer Vision,6,15.0
+Systems and Infrastructure,NLP and Artificial Intelligence,4,10.0
+Algorithms,Systems and Infrastructure,3,7.5
+Computer Vision,Systems and Infrastructure,2,5.0
+Algorithms,NLP and Artificial Intelligence,1,2.5
+Algorithms,Computer Vision,1,2.5
+Systems and Infrastructure,Algorithms,1,2.5
+Computer Vision,Algorithms,1,2.5

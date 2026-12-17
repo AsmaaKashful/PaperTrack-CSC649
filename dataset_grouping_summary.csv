@@ -1,0 +1,2 @@
+total_papers,total_groups,singleton_groups,multi_paper_groups,largest_group_size,train_test_group_overlap,train_unused_group_overlap,test_unused_group_overlap,mixed_label_groups,excluded_unused_records,fresh_evaluation_pool_size
+20000,19986,19972,14,2,0,3,0,0,3,15996

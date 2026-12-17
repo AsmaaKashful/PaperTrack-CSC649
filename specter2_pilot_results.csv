@@ -1,0 +1,2 @@
+model,device,batch_size,number_of_documents,embedding_dimension,total_processing_seconds,average_seconds_per_paper,estimated_minutes_4000
+SPECTER2,cpu,2,8,768,2.546307099983096,0.318288387497887,21.219225833192468

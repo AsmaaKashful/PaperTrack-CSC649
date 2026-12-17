@@ -1,0 +1,63 @@
+{
+    "random_state": 42,
+    "training_samples": 3200,
+    "testing_samples": 800,
+    "testing_samples_per_class": 200,
+    "input_configuration": "Title + Abstract",
+    "tfidf": {
+        "max_features": 5000,
+        "stop_words": "english",
+        "dtype": "float32",
+        "norm": "l2"
+    },
+    "specter2": {
+        "base_model": "allenai/specter2_base",
+        "adapter": "allenai/specter2_classification",
+        "embedding_dimensions": 768,
+        "max_length": 512
+    },
+    "models": {
+        "naive_bayes": {
+            "alpha": 1.0
+        },
+        "logistic_regression": {
+            "C": 1.0,
+            "max_iter": 1000,
+            "random_state": 42
+        },
+        "tfidf_svm": {
+            "configuration": "Lexical Only",
+            "tfidf_weight": 1.0,
+            "specter2_weight": 0.0,
+            "C": 1.0,
+            "mean_cv_accuracy": 0.93625,
+            "mean_cv_macro_f1": 0.9362691729627356,
+            "std_cv_macro_f1": 0.004868961406360901
+        },
+        "specter2_svm": {
+            "configuration": "Semantic Only",
+            "tfidf_weight": 0.0,
+            "specter2_weight": 1.0,
+            "C": 1.0,
+            "mean_cv_accuracy": 0.9375,
+            "mean_cv_macro_f1": 0.9375900365515403,
+            "std_cv_macro_f1": 0.011134614112932583
+        },
+        "hybrid_svm": {
+            "configuration": "Lexical Dominant",
+            "tfidf_weight": 1.0,
+            "specter2_weight": 0.5,
+            "C": 1.0,
+            "mean_cv_accuracy": 0.9421875,
+            "mean_cv_macro_f1": 0.9422145002464299,
+            "std_cv_macro_f1": 0.005261405185476768
+        }
+    },
+    "svm_max_iter": 20000,
+    "normalization": "Separate L2 and final L2",
+    "primary_evaluation_metric": "Macro F1",
+    "training_data_sha256": "266e3eee56dde3cba8ddf2d405c913a7843634f64dea801f7faf1e1a60a46e4a",
+    "final_testing_data_sha256": "a0f3dfc92126f937ffd2f387c95e1e9ec75f16e107a92528b8a74fd82e821e50",
+    "final_testing_aligned_sha256": "a53fc33a35b65df56c7bf84cc6118a300596c5a4d281f9308dc6eb78fa3bec95",
+    "final_testing_metadata_sha256": "cf42fab551655652ec63ac8ed98fbefac1c7c1b1ca63a937acae01ee63a63998"
+}

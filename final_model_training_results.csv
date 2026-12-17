@@ -1,0 +1,6 @@
+model,model_key,training_samples,feature_dimensions,training_time_seconds,training_iterations,model_size_bytes,model_size_kb,convergence_warning,model_filename
+TF-IDF + Naive Bayes,naive_bayes,3200,5000,0.012400399999023648,,320839,313.3193359375,False,final_naive_bayes_model.pkl
+TF-IDF + Logistic Regression,logistic_regression,3200,5000,0.2352059000004374,32.0,80903,79.0068359375,False,final_logistic_regression_model.pkl
+TF-IDF + Linear SVM,tfidf_svm,3200,5000,0.07180910000170115,32.0,160771,157.0029296875,False,final_tfidf_svm_model.pkl
+SPECTER2 + Linear SVM,specter2_svm,3200,768,0.9945140000018,8.0,25347,24.7529296875,False,final_specter2_svm_model.pkl
+Optimized Hybrid + Linear SVM,hybrid_svm,3200,5768,0.5055710999986331,33.0,185347,181.0029296875,False,final_hybrid_svm_model.pkl

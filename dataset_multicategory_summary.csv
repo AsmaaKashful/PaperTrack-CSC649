@@ -1,0 +1,5 @@
+label,track_name,total_papers,multi_category_papers,average_categories,multi_category_percentage
+0,Algorithms,5000,3248,2.1074,64.96
+1,NLP and Artificial Intelligence,5000,3340,2.074,66.8
+2,Systems and Infrastructure,5000,3109,2.006,62.18
+3,Computer Vision,5000,2400,1.6734,48.0

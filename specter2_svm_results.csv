@@ -1,0 +1,2 @@
+model,feature_dimension,accuracy,macro_precision,macro_recall,macro_f1_score,training_time_seconds,prediction_time_seconds,correct_predictions,incorrect_predictions
+SPECTER2 + SVM,768,0.945,0.9454729839266522,0.9450000000000001,0.9451520298442452,0.7286067000823095,0.013125099940225482,756,44

@@ -1,0 +1,5 @@
+baseline,both_correct,both_wrong,hybrid_only_correct,baseline_only_correct,discordant_pairs,mcnemar_exact_p_value,holm_adjusted_p_value,significant_at_0_05
+TF-IDF + Naive Bayes,732,25,28,15,43,0.0659940344557981,0.2639761378231924,False
+TF-IDF + Logistic Regression,738,28,22,12,34,0.12144948495551944,0.3643484548665583,False
+TF-IDF + Linear SVM,736,23,24,17,41,0.34888887944907765,0.6977777588981553,False
+SPECTER2 + Linear SVM,748,32,12,8,20,0.5034446716308594,0.6977777588981553,False

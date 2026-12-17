@@ -1,0 +1,3 @@
+is_multi_category,total_papers,incorrect_predictions,error_rate_percent,category_type
+False,314,10,3.1847133757961785,Single-category
+True,486,30,6.172839506172839,Multi-category

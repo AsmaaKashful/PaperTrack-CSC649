@@ -1,0 +1,2 @@
+total_papers,similarity_threshold,candidate_pairs,cross_train_test_pairs,different_label_pairs,feature_dimensions,feature_extraction_seconds,similarity_search_seconds,total_execution_seconds
+20000,0.85,13,0,0,50000,68.12191110000094,3196.6148056,3268.914520100001
