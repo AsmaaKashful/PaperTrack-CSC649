@@ -204,7 +204,7 @@ This demonstrates a trade-off between classification performance and computation
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/nadhirahkashful-collab/PaperTrack-CSC649.git
+git clone https://github.com/AsmaaKashful/PaperTrack-CSC649.git
 cd PaperTrack-CSC649
 ```
 
